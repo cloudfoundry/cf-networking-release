@@ -10,16 +10,16 @@ replace (
 )
 
 require (
-	code.cloudfoundry.org/cf-networking-helpers v0.104.0
-	code.cloudfoundry.org/clock v1.97.0
-	code.cloudfoundry.org/debugserver v0.124.0
-	code.cloudfoundry.org/diego-logging-client v0.134.0
+	code.cloudfoundry.org/cf-networking-helpers v0.105.0
+	code.cloudfoundry.org/clock v1.98.0
+	code.cloudfoundry.org/debugserver v0.125.0
+	code.cloudfoundry.org/diego-logging-client v0.135.0
 	code.cloudfoundry.org/filelock v0.90.0
 	code.cloudfoundry.org/garden v0.13.0
-	code.cloudfoundry.org/lager/v3 v3.96.0
-	code.cloudfoundry.org/locket v1.22.0
-	code.cloudfoundry.org/policy_client v0.129.0
-	code.cloudfoundry.org/tlsconfig v0.73.0
+	code.cloudfoundry.org/lager/v3 v3.97.0
+	code.cloudfoundry.org/locket v1.23.0
+	code.cloudfoundry.org/policy_client v0.130.0
+	code.cloudfoundry.org/tlsconfig v0.74.0
 	example-apps/spammer v0.0.0-00010101000000-000000000000
 	github.com/benjamintf1/unmarshalledmatchers v1.0.0
 	github.com/cloudfoundry-community/go-uaa v0.5.1
@@ -53,9 +53,9 @@ require (
 )
 
 require (
-	code.cloudfoundry.org/bbs v1.35.0 // indirect
-	code.cloudfoundry.org/diego-db-helpers v0.27.0 // indirect
-	code.cloudfoundry.org/durationjson v0.99.0 // indirect
+	code.cloudfoundry.org/bbs v1.38.0 // indirect
+	code.cloudfoundry.org/diego-db-helpers v0.28.0 // indirect
+	code.cloudfoundry.org/durationjson v0.100.0 // indirect
 	code.cloudfoundry.org/go-diodes v0.0.0-20261109092731-97a033397c51 // indirect
 	code.cloudfoundry.org/go-log-cache/v3 v3.1.2 // indirect
 	code.cloudfoundry.org/go-loggregator/v10 v10.3.1 // indirect
@@ -68,7 +68,7 @@ require (
 	github.com/cloudfoundry/sonde-go v0.0.0-20260818080958-d46298cd8513 // indirect
 	github.com/go-gorp/gorp/v3 v3.1.0 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
-	github.com/go-sql-driver/mysql v1.10.2 // indirect
+	github.com/go-sql-driver/mysql v1.11.0 // indirect
 	github.com/go-task/slim-sprig/v3 v3.0.0 // indirect
 	github.com/gogo/protobuf v1.3.2 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
@@ -102,8 +102,8 @@ require (
 	golang.org/x/text v0.44.0 // indirect
 	golang.org/x/time v0.16.0 // indirect
 	golang.org/x/tools v0.53.0 // indirect
-	google.golang.org/genproto/googleapis/api v0.0.0-20261118221215-c8830f628b3f // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261118221215-c8830f628b3f // indirect
+	google.golang.org/genproto/googleapis/api v0.0.0-20261123191846-1e707ab9fbc2 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261123191846-1e707ab9fbc2 // indirect
 	google.golang.org/grpc v1.85.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
