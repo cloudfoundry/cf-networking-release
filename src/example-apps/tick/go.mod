@@ -3,8 +3,8 @@ module tick
 go 1.27.3
 
 require (
-	code.cloudfoundry.org/cf-networking-helpers v0.104.0
-	code.cloudfoundry.org/localip v0.98.0
+	code.cloudfoundry.org/cf-networking-helpers v0.105.0
+	code.cloudfoundry.org/localip v0.99.0
 	github.com/onsi/ginkgo/v2 v2.34.0
 	github.com/onsi/gomega v1.44.0
 	github.com/ryanmoran/viron v0.0.0-20150922192335-f3865b4826c8

@@ -1,7 +1,7 @@
-code.cloudfoundry.org/cf-networking-helpers v0.104.0 h1:DijsqET1tKUugwQia5Myvty8Ax8ENuQPFKPLEFq+/hs=
-code.cloudfoundry.org/cf-networking-helpers v0.104.0/go.mod h1:1b01C3YkWMvxg1XlE/3ULb6PyilzmU6MsivGw13B9IA=
-code.cloudfoundry.org/localip v0.98.0 h1:1rR0SQjTDAzgirABwxdMBxyoUelMqkkzFAyUfS1nPIQ=
-code.cloudfoundry.org/localip v0.98.0/go.mod h1:Y+pz4/OU+A9cVFN/yX2iSspjBHDYOCON/bus2fXA85I=
+code.cloudfoundry.org/cf-networking-helpers v0.105.0 h1:GqQvKHZwoOnF5OPzKwVqQzR12qG/3ByonrWUB5RHKZE=
+code.cloudfoundry.org/cf-networking-helpers v0.105.0/go.mod h1:nA3W8AIi3KkRScoxxrPDr23R7lcJCa/TjQiXpnGEEpM=
+code.cloudfoundry.org/localip v0.99.0 h1:EtPA86lCLEhPTx4e9C1YhF7S0WX6W8tAHlty8hNVqJk=
+code.cloudfoundry.org/localip v0.99.0/go.mod h1:04LNvr+ZWt3uElbpJHZaXexmKybMM++wdw3P4QM5c0k=
 github.com/Masterminds/semver/v3 v3.5.0 h1:kQceYJfbupGfZOKZQg0kou0DgAKhzDg2NZPAwZ/2OOE=
 github.com/Masterminds/semver/v3 v3.5.0/go.mod h1:4V+yj/TJE1HU9XfppCwVMZq3I84lprf4nC11bSS5beM=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
