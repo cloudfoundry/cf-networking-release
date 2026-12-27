@@ -15,6 +15,53 @@
 
 
 
+
+
+
+<a name="v0.16.2"></a>
+## [v0.16.2] - 2026-12-21
+### Fix
+- Correct off-by-one ranks in PercentileNearestRank ([#191](https://github.com/montanaflynn/stats/issues/191))
+- Correct off-by-one ranks in PercentileWeighted ([#189](https://github.com/montanaflynn/stats/issues/189))
+
+### CI
+- Run lint on stable Go instead of a pinned version ([#195](https://github.com/montanaflynn/stats/issues/195))
+- Require lint to pass before merging ([#194](https://github.com/montanaflynn/stats/issues/194))
+- Check coverage in CI instead of Codecov ([#193](https://github.com/montanaflynn/stats/issues/193))
+- Add lint and PR title checks ([#190](https://github.com/montanaflynn/stats/issues/190))
+
+
+<a name="v0.16.1"></a>
+## [v0.16.1] - 2026-12-20
+### Fix
+- Correct ExponentialRegression fits at float64 extremes ([#183](https://github.com/montanaflynn/stats/issues/183))
+
+### CI
+- Add a Contributors section to release notes ([#186](https://github.com/montanaflynn/stats/issues/186))
+
+
+<a name="v0.16.0"></a>
+## [v0.16.0] - 2026-12-20
+### Fix
+- Take subnormal logs correctly in NormLogPdf, NormEntropy, Entropy ([#184](https://github.com/montanaflynn/stats/issues/184))
+- Reject multiple infinite weights in PercentileWeighted ([#181](https://github.com/montanaflynn/stats/issues/181))
+- Correct regression fits for subnormal values on amd64 ([#182](https://github.com/montanaflynn/stats/issues/182))
+- Rescale Minkowski powers that underflow at large lambda ([#178](https://github.com/montanaflynn/stats/issues/178))
+- Keep subnormal values in the WeightedMean overflow fallback ([#176](https://github.com/montanaflynn/stats/issues/176))
+- Keep NormPpf finite and accurate for subnormal p ([#175](https://github.com/montanaflynn/stats/issues/175))
+- Never return a zero-weight value from PercentileWeighted ([#179](https://github.com/montanaflynn/stats/issues/179))
+- Keep PercentileWeighted correct when weights overflow ([#172](https://github.com/montanaflynn/stats/issues/172))
+- Keep GeometricMean finite and accurate at float64 extremes ([#168](https://github.com/montanaflynn/stats/issues/168))
+- Stop HarmonicMean returning 0 or +Inf for extreme values ([#167](https://github.com/montanaflynn/stats/issues/167))
+- Use the Chebyshev distance for an infinite Minkowski order ([#171](https://github.com/montanaflynn/stats/issues/171))
+- Rescale WeightedMean when the sum of weights overflows ([#170](https://github.com/montanaflynn/stats/issues/170))
+- Keep Sigmoid results nonzero for large negative inputs ([#169](https://github.com/montanaflynn/stats/issues/169))
+- Propagate NaN through PercentileWeighted and Quartile ([#166](https://github.com/montanaflynn/stats/issues/166))
+
+### Performance
+- Sort once in Quartile and QuartileOutliers ([#177](https://github.com/montanaflynn/stats/issues/177))
+
+
 <a name="v0.15.0"></a>
 ## [v0.15.0] - 2026-11-29
 ### Fix
@@ -690,7 +737,10 @@
 - Merge pull request [#4](https://github.com/montanaflynn/stats/issues/4) from saromanov/sample
 
 
-[Unreleased]: https://github.com/montanaflynn/stats/compare/v0.15.0...HEAD
+[Unreleased]: https://github.com/montanaflynn/stats/compare/v0.16.2...HEAD
+[v0.16.2]: https://github.com/montanaflynn/stats/compare/v0.16.1...v0.16.2
+[v0.16.1]: https://github.com/montanaflynn/stats/compare/v0.16.0...v0.16.1
+[v0.16.0]: https://github.com/montanaflynn/stats/compare/v0.15.0...v0.16.0
 [v0.15.0]: https://github.com/montanaflynn/stats/compare/v0.14.0...v0.15.0
 [v0.14.0]: https://github.com/montanaflynn/stats/compare/v0.13.0...v0.14.0
 [v0.13.0]: https://github.com/montanaflynn/stats/compare/v0.12.7...v0.13.0
