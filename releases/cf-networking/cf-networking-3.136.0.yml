@@ -1,0 +1,112 @@
+name: cf-networking
+version: 3.136.0
+commit_hash: b97162f7
+uncommitted_changes: false
+jobs:
+- name: bbr-cfnetworkingdb
+  version: c43957837844d889c2eee15b3bc9e8b5d032731785f231c5e2e2f387428de303
+  fingerprint: c43957837844d889c2eee15b3bc9e8b5d032731785f231c5e2e2f387428de303
+  sha1: sha256:37740e4fad3221317c990178ce3fa577afbeedc93a16de7fff8acf86e07f9202
+  packages: []
+- name: bosh-dns-adapter
+  version: 952eaf801c799bde60d791005ec95b1b2697cecc7c49fe94ce8349a6c05bf922
+  fingerprint: 952eaf801c799bde60d791005ec95b1b2697cecc7c49fe94ce8349a6c05bf922
+  sha1: sha256:0538ffb4dde37a2062e18f10cb0e7c5279812392c8408de7ed2544b7e1009a9c
+  packages:
+  - bosh-dns-adapter
+  - cf-networking-healthchecker
+- name: garden-cni
+  version: f291b4eedeb7feb88c620eee9466794b64911c43b8402ad472180d52d40043ba
+  fingerprint: f291b4eedeb7feb88c620eee9466794b64911c43b8402ad472180d52d40043ba
+  sha1: sha256:c7db022a8dc472361829bb384a1c369e6c60007bd7f62d1e03191ff7e23c75c0
+  packages:
+  - runc-cni
+- name: performance-test-sd
+  version: 7b7ae81c53470cf22075d69a74cd54fd8aa03fe60a5a29bf73b9b69f37d8be17
+  fingerprint: 7b7ae81c53470cf22075d69a74cd54fd8aa03fe60a5a29bf73b9b69f37d8be17
+  sha1: sha256:68fa1dbf189036a517f8b8cca45a66335456e700bfca59430856da1a42fee472
+  packages:
+  - golang-1.27-linux
+  - performance-test-sd
+- name: policy-server
+  version: 0717f110189e83cf99e25d26d14eafee192ada36a2042bda97063bc228682a02
+  fingerprint: 0717f110189e83cf99e25d26d14eafee192ada36a2042bda97063bc228682a02
+  sha1: sha256:25c178640cae34d751f76e0981440e38edf768989ada2eeddfe1184db35752ee
+  packages:
+  - policy-server
+  - networking-ctl-utils
+- name: policy-server-asg-syncer
+  version: 313679dc558e123275466ce6759cb62ade58415d76c8f302e223be5fb7cd9594
+  fingerprint: 313679dc558e123275466ce6759cb62ade58415d76c8f302e223be5fb7cd9594
+  sha1: sha256:27d38cbead549a5692012d3f7315efac0cf8de2f4e1b4442b8345cdbb7bb7ea2
+  packages:
+  - policy-server
+- name: policy-server-internal
+  version: 4d8280dfea06d64e3c6dce062d8376a2baacecd7c9a5424aee5dbc4f427d6c4b
+  fingerprint: 4d8280dfea06d64e3c6dce062d8376a2baacecd7c9a5424aee5dbc4f427d6c4b
+  sha1: sha256:5ac1d9febe7d7630c2eea8d04ce9142b8ff461b815e2f2372ef5ebf02b671012
+  packages:
+  - policy-server
+  - networking-ctl-utils
+- name: service-discovery-controller
+  version: d625ede4c02799d8966b625df85e597054a00093072fb10f13e70582160b8a6b
+  fingerprint: d625ede4c02799d8966b625df85e597054a00093072fb10f13e70582160b8a6b
+  sha1: sha256:1d8542a214e57187f77383fd142bb82bae7b0c6104a347b45ca07a0e7addfdee
+  packages:
+  - service-discovery-controller
+packages:
+- name: bosh-dns-adapter
+  version: a9114ce44f9e164a84656d5c6452d3aa2ebd771ef23decaa7c0fa219dc5ca826
+  fingerprint: a9114ce44f9e164a84656d5c6452d3aa2ebd771ef23decaa7c0fa219dc5ca826
+  sha1: sha256:2f3f2d0721a7d03ae2ed38ba62f2a97b86c37a1ef27c493f9825f81dc49c9341
+  dependencies:
+  - golang-1.27-linux
+- name: cf-networking-golang-1.27-linux
+  version: a4b9691a812fb7d4d176d4e4f8c781a9eb2184b10c63cb78d6ad113ade19d2dc
+  fingerprint: a4b9691a812fb7d4d176d4e4f8c781a9eb2184b10c63cb78d6ad113ade19d2dc
+  sha1: sha256:25a783cdf574df21e2492aa676282f0907a06db377eca9b73cd7efaf483fff79
+  dependencies: []
+- name: cf-networking-healthchecker
+  version: 64f0518d97deccee36b072074a176d6c6460816678ed71a31ed14060dcd954bd
+  fingerprint: 64f0518d97deccee36b072074a176d6c6460816678ed71a31ed14060dcd954bd
+  sha1: sha256:0633d0d65ce98ed5aa706a38f9da0d67abc4b9c7cae89273f9430d6e0112807c
+  dependencies:
+  - cf-networking-golang-1.27-linux
+- name: golang-1.27-linux
+  version: a4b9691a812fb7d4d176d4e4f8c781a9eb2184b10c63cb78d6ad113ade19d2dc
+  fingerprint: a4b9691a812fb7d4d176d4e4f8c781a9eb2184b10c63cb78d6ad113ade19d2dc
+  sha1: sha256:25a783cdf574df21e2492aa676282f0907a06db377eca9b73cd7efaf483fff79
+  dependencies: []
+- name: networking-ctl-utils
+  version: aa49b291cffdc94783580a51803f3cdeca57664f2f934af5e88b8e2d3671e276
+  fingerprint: aa49b291cffdc94783580a51803f3cdeca57664f2f934af5e88b8e2d3671e276
+  sha1: sha256:7364dd4688d78dbdf8de68a5ca3a9c2484a604fa34f9960f18c022ed945b49d2
+  dependencies: []
+- name: performance-test-sd
+  version: 91af36402e85210f132450345e418faa673d41e423813abb744f46fe58985753
+  fingerprint: 91af36402e85210f132450345e418faa673d41e423813abb744f46fe58985753
+  sha1: sha256:19d4b28aa7276c5c229d32870a181a0254d686b11da16aeb80f04c76ae3079d8
+  dependencies: []
+- name: policy-server
+  version: 3203047c37bca6ddd09ddf4b8811e032a9514358b638debe0d541fb7a9631357
+  fingerprint: 3203047c37bca6ddd09ddf4b8811e032a9514358b638debe0d541fb7a9631357
+  sha1: sha256:726a24270e20ac08282ba2e2777e60ff1475840eb60f7acf8d6e9ef0dcb30503
+  dependencies:
+  - golang-1.27-linux
+- name: runc-cni
+  version: 5eb26fa60c7a4f45da328c346be62281b7961683825135c019b3c35ab08942a7
+  fingerprint: 5eb26fa60c7a4f45da328c346be62281b7961683825135c019b3c35ab08942a7
+  sha1: sha256:f333ecda3cb4150fa9d3f151543bd8e63d5a8c235398708f2eaea2b6a3a1c2f5
+  dependencies:
+  - golang-1.27-linux
+- name: service-discovery-controller
+  version: 1fbda5f29b54796d5977fa0f4588481dd608e74d7385e73613cf946ac5adc9a0
+  fingerprint: 1fbda5f29b54796d5977fa0f4588481dd608e74d7385e73613cf946ac5adc9a0
+  sha1: sha256:46efb519532c29f2dac8fb63da220cdc307d0bf6d5ecec9638cc1865a6b3a095
+  dependencies:
+  - golang-1.27-linux
+license:
+  version: 6c36e43187d69232e95e1bc0fadca8a51c0f5d23fdc4ab5785ec823cff67fe80
+  fingerprint: 6c36e43187d69232e95e1bc0fadca8a51c0f5d23fdc4ab5785ec823cff67fe80
+  sha1: sha256:f9be553e9526d19d055bcc26409111dc787461d490ac8af626e88ea9493bb35f
+no_compression: false
